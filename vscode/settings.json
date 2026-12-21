@@ -1,0 +1,166 @@
+// ~/.config/Code/User/settings.json
+{
+    //###########################################################################
+    // SETTINGS
+    //###########################################################################
+
+    //===========================================================================
+    // Indentation
+    //===========================================================================
+    "editor.detectIndentation": false, // always use the settings below, not the file's own indent
+    "editor.tabSize": 4, // indent = 4 columns
+    "editor.insertSpaces": true, // Tab inserts spaces
+    //===========================================================================
+    // Display
+    //===========================================================================
+    "editor.renderWhitespace": "all", // show spaces and tabs as dots and arrows
+    //===========================================================================
+    // Files
+    //===========================================================================
+    "files.autoSave": "afterDelay", // auto save after a short delay
+    //===========================================================================
+    // Zoom
+    //===========================================================================
+    "window.zoomLevel": 0, // window zoom
+    //===========================================================================
+    // Terminal
+    //===========================================================================
+    "terminal.integrated.enableMultiLinePasteWarning": "never", // no warning on multi-line paste
+
+    //###########################################################################
+    // BUILT-IN
+    //###########################################################################
+
+    //===========================================================================
+    // Themes
+    //===========================================================================
+    "workbench.colorTheme": "Monokai Dimmed",
+    //===========================================================================
+    // Linked Editing
+    //===========================================================================
+    "editor.linkedEditing": true, // rename paired HTML/JSX tags together
+
+    //###########################################################################
+    // EXTENSIONS
+    //###########################################################################
+
+    //===========================================================================
+    // Material Icon Theme
+    //===========================================================================
+    "workbench.iconTheme": "material-icon-theme",
+    //===========================================================================
+    // Peacock
+    //===========================================================================
+    "peacock.favoriteColors": [
+        { "name": "H1 Purple", "value": "#8E5BA6" },
+        { "name": "H2 Red", "value": "#A94442" },
+        { "name": "H3 Green", "value": "#4F8A3A" },
+        { "name": "H4 Blue", "value": "#4778A8" },
+        { "name": "H5 Orange", "value": "#B07D45" },
+        { "name": "H6 Teal", "value": "#3E847E" }
+    ],
+    //===========================================================================
+    // Error Lens
+    //===========================================================================
+    "errorLens.enabledDiagnosticLevels": ["error", "warning"], // hide info and hints
+    //===========================================================================
+    // Todo Tree
+    //===========================================================================
+    "todo-tree.ripgrep.ripgrep": "/usr/bin/rg", // system ripgrep
+    "todo-tree.general.tags": [
+        "BUG",
+        "HACK",
+        "FIXME",
+        "TODO",
+        "XXX"
+    ],
+    //===========================================================================
+    // Vim
+    //===========================================================================
+    "editor.lineNumbers": "relative", // counted from the cursor line
+    //===========================================================================
+    // GitHub Copilot
+    //===========================================================================
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    //===========================================================================
+    // Claude Code
+    //===========================================================================
+    "claudeCode.newLook": true,
+    "claudeCode.hideOnboarding": true,
+    //===========================================================================
+    // GitLens
+    //===========================================================================
+    "gitlens.graph.details.location": "auto",
+    //===========================================================================
+    // Markdown All in One
+    //===========================================================================
+    "markdown.extension.bold.indicator": "__", // Ctrl + B -> __bold__
+    "markdown.extension.italic.indicator": "*", // Ctrl + I -> *italic*
+    //===========================================================================
+    // Markdown Preview Enhanced
+    //===========================================================================
+    "markdown-preview-enhanced.codeBlockTheme": "monokai.css", // dark code blocks
+    "markdown-preview-enhanced.previewColorScheme": "editorColorScheme", // follow the VSCode theme
+    //===========================================================================
+    // Even Better TOML
+    //===========================================================================
+    "[toml]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "tamasfe.even-better-toml"
+    },
+    //===========================================================================
+    // LeetCode
+    //===========================================================================
+    "leetcode.defaultLanguage": "python3", // language for new solutions
+    "leetcode.workspaceFolder": "/home/distortinger/projects/github.com/distortinger/dsa/leetcode", // $DISTORTINGER/dsa/leetcode
+    //===========================================================================
+    // Competitive Programming Helper
+    //===========================================================================
+    "cph.general.defaultLanguage": "python", // solution file created for each new problem
+    //===========================================================================
+    // shfmt
+    //===========================================================================
+    "[shellscript]": {
+        "editor.formatOnSave": true, // format Bash scripts on save
+        "editor.defaultFormatter": "mkhl.shfmt" // shfmt as the shell formatter
+    },
+    "shfmt.executableArgs": [
+        "-ci" // indent case branches
+    ],
+    //===========================================================================
+    // Python
+    //===========================================================================
+    "python.analysis.typeCheckingMode": "standard", // flag type errors
+    //===========================================================================
+    // Ruff
+    //===========================================================================
+    "[python]": {
+        "editor.formatOnSave": true, // format Python files on save
+        "editor.defaultFormatter": "charliermarsh.ruff", // Ruff as the Python formatter
+        "editor.codeActionsOnSave": {
+            "source.organizeImports.ruff": "explicit", // sort imports
+            "source.fixAll.ruff": "explicit" // fix lint issues
+        }
+    },
+    //===========================================================================
+    // Django
+    //===========================================================================
+    "files.associations": {
+        "**/templates/**/*.html": "django-html" // Django highlighting in templates
+    },
+    "emmet.includeLanguages": {
+        "django-html": "html" // HTML abbreviations in Django templates
+    },
+    //===========================================================================
+    // Prettier
+    //===========================================================================
+    "[javascript][typescript][javascriptreact][typescriptreact][html][css][scss][json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    }
+}
