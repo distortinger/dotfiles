@@ -1,0 +1,2 @@
+# GitHub: show // comments in VSCode configs as comments, not as errors
+vscode/*.json linguist-language=JSON-with-Comments
