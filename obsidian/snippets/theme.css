@@ -4,6 +4,29 @@
 /*===========================================================================
 /* --- Dark Theme --- */
 .theme-dark {
-    --background-primary: #272822; /* notes */
-    --background-secondary: #1e1f1c; /* sidebars */
+  --background-primary: #272822; /* notes */
+  --background-secondary: #1e1f1c; /* sidebars */
+}
+
+/*===========================================================================
+/* CODE
+/*===========================================================================
+/* --- Code Blocks --- */
+.theme-dark {
+  --code-background: #3e3d32; /* code block background */
+}
+
+/* --- Syntax --- */
+.theme-dark {
+  --code-normal: #f8f8f2; /* plain code */
+  --code-comment: #75715e; /* comments */
+  --code-keyword: #f92672; /* if, def, return */
+  --code-operator: #f92672; /* = + && */
+  --code-tag: #f92672; /* HTML tags */
+  --code-function: #a6e22e; /* function names */
+  --code-property: #66d9ef; /* types, attributes */
+  --code-string: #e6db74; /* "strings" */
+  --code-value: #ae81ff; /* numbers, true, null */
+  --code-important: #fd971f; /* decorators, regex */
+  --code-punctuation: #f8f8f2; /* ( ) , ; */
 }
