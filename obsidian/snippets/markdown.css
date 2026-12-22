@@ -1,13 +1,13 @@
-/* .obsidian/snippets/styles.css */
+/* .obsidian/snippets/markdown.css */
 /*===========================================================================
 /* TEXT
 /*===========================================================================
 /* --- Plain Text --- */
 .markdown-source-view .cm-line {
-    color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
 }
 .markdown-preview-view {
-    color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
 }
 
 /* --- Italics --- */
@@ -15,8 +15,8 @@
 .markdown-preview-view em,
 .markdown-rendered em,
 .markdown-embed em {
-    color: rgb(128, 128, 128);
-    font-style: italic;
+  color: rgb(117, 113, 94);
+  font-style: italic;
 }
 
 /* --- Bold --- */
@@ -31,9 +31,9 @@
 .markdown-embed strong,
 .markdown-embed em strong,
 .markdown-embed strong em {
-    color: rgb(201, 164, 76);
-    font-style: italic;
-    font-weight: 700;
+  color: rgb(201, 164, 76);
+  font-style: italic;
+  font-weight: 700;
 }
 
 /*===========================================================================
@@ -42,7 +42,7 @@
 /* --- Internal Links --- */
 .markdown-source-view .internal-link,
 .markdown-preview-view .internal-link {
-    color: black;
+  color: black;
 }
 
 /*===========================================================================
@@ -52,8 +52,8 @@
 .markdown-source-view.mod-cm6 .cm-inline-code:not(.cm-formatting),
 .markdown-source-view.mod-cm6 .cm-line code,
 .markdown-preview-view code {
-    color: rgb(199, 37, 78);
-    background-color: rgb(24, 24, 24);
+  color: rgb(199, 37, 78);
+  background-color: rgb(24, 24, 24);
 }
 
 /*===========================================================================
@@ -62,35 +62,35 @@
 /* --- Heading 1 --- */
 .markdown-source-view .cm-header-1,
 .markdown-preview-view h1 {
-    color: rgb(142, 91, 166);
+  color: rgb(142, 91, 166);
 }
 
 /* --- Heading 2 --- */
 .markdown-source-view .cm-header-2,
 .markdown-preview-view h2 {
-    color: rgb(169, 68, 66);
+  color: rgb(169, 68, 66);
 }
 
 /* --- Heading 3 --- */
 .markdown-source-view .cm-header-3,
 .markdown-preview-view h3 {
-    color: rgb(79, 138, 58);
+  color: rgb(79, 138, 58);
 }
 
 /* --- Heading 4 --- */
 .markdown-source-view .cm-header-4,
 .markdown-preview-view h4 {
-    color: rgb(71, 120, 168);
+  color: rgb(71, 120, 168);
 }
 
 /* --- Heading 5 --- */
 .markdown-source-view .cm-header-5,
 .markdown-preview-view h5 {
-    color: rgb(176, 125, 69);
+  color: rgb(176, 125, 69);
 }
 
 /* --- Heading 6 --- */
 .markdown-source-view .cm-header-6,
 .markdown-preview-view h6 {
-    color: rgb(62, 132, 126);
+  color: rgb(62, 132, 126);
 }

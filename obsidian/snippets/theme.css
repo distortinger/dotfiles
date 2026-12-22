@@ -1,0 +1,9 @@
+/* .obsidian/snippets/theme.css */
+/*===========================================================================
+/* BACKGROUND
+/*===========================================================================
+/* --- Dark Theme --- */
+.theme-dark {
+    --background-primary: #272822; /* notes */
+    --background-secondary: #1e1f1c; /* sidebars */
+}
