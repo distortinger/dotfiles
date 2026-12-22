@@ -1,0 +1,4 @@
+// ~/.config/sublime-text/Packages/User/Default.sublime-keymap
+[
+    { "keys": ["alt+p"], "command": "show_overlay", "args": {"overlay": "goto", "show_files": true} }, // Goto Anything
+]

@@ -1,0 +1,6 @@
+// ~/.config/sublime-text/Packages/User/Preferences.sublime-settings
+{
+    "word_wrap": true, // wrap long lines in every file
+    "theme": "Default Dark.sublime-theme", // dark UI
+    "color_scheme": "Monokai.sublime-color-scheme", // editor text colors
+}
