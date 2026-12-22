@@ -1,0 +1,96 @@
+/* .obsidian/snippets/styles.css */
+/*===========================================================================
+/* TEXT
+/*===========================================================================
+/* --- Plain Text --- */
+.markdown-source-view .cm-line {
+    color: rgb(255, 255, 255);
+}
+.markdown-preview-view {
+    color: rgb(255, 255, 255);
+}
+
+/* --- Italics --- */
+.markdown-source-view .cm-em,
+.markdown-preview-view em,
+.markdown-rendered em,
+.markdown-embed em {
+    color: rgb(128, 128, 128);
+    font-style: italic;
+}
+
+/* --- Bold --- */
+.markdown-source-view .cm-strong,
+.markdown-source-view .cm-em.cm-strong,
+.markdown-preview-view strong,
+.markdown-preview-view em strong,
+.markdown-preview-view strong em,
+.markdown-rendered strong,
+.markdown-rendered em strong,
+.markdown-rendered strong em,
+.markdown-embed strong,
+.markdown-embed em strong,
+.markdown-embed strong em {
+    color: rgb(201, 164, 76);
+    font-style: italic;
+    font-weight: 700;
+}
+
+/*===========================================================================
+/* LINKS
+/*===========================================================================
+/* --- Internal Links --- */
+.markdown-source-view .internal-link,
+.markdown-preview-view .internal-link {
+    color: black;
+}
+
+/*===========================================================================
+/* CODE
+/*===========================================================================
+/* --- Inline Code --- */
+.markdown-source-view.mod-cm6 .cm-inline-code:not(.cm-formatting),
+.markdown-source-view.mod-cm6 .cm-line code,
+.markdown-preview-view code {
+    color: rgb(199, 37, 78);
+    background-color: rgb(24, 24, 24);
+}
+
+/*===========================================================================
+/* HEADERS
+/*===========================================================================
+/* --- Heading 1 --- */
+.markdown-source-view .cm-header-1,
+.markdown-preview-view h1 {
+    color: rgb(142, 91, 166);
+}
+
+/* --- Heading 2 --- */
+.markdown-source-view .cm-header-2,
+.markdown-preview-view h2 {
+    color: rgb(169, 68, 66);
+}
+
+/* --- Heading 3 --- */
+.markdown-source-view .cm-header-3,
+.markdown-preview-view h3 {
+    color: rgb(79, 138, 58);
+}
+
+/* --- Heading 4 --- */
+.markdown-source-view .cm-header-4,
+.markdown-preview-view h4 {
+    color: rgb(71, 120, 168);
+}
+
+/* --- Heading 5 --- */
+.markdown-source-view .cm-header-5,
+.markdown-preview-view h5 {
+    color: rgb(176, 125, 69);
+}
+
+/* --- Heading 6 --- */
+.markdown-source-view .cm-header-6,
+.markdown-preview-view h6 {
+    color: rgb(62, 132, 126);
+}
