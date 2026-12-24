@@ -28,5 +28,8 @@
         "titleBar.inactiveBackground": "#4778a899",
         "titleBar.inactiveForeground": "#e7e7e799"
     },
-    "peacock.color": "#4778A8"
+    "peacock.color": "#4778A8",
+    "files.associations": {
+        "*tmux.conf": "tmux"
+    }
 }
