@@ -1,0 +1,29 @@
+# Ptyxis (Fedora's default terminal)
+# Load: dconf load /org/gnome/Ptyxis/ < ptyxis/ptyxis.dconf
+# Show current settings: dconf dump /org/gnome/Ptyxis/
+
+[/]
+audible-bell=false
+visual-bell=false
+default-profile-uuid='3c9807d53f771f88108ceb156b25764d'
+profile-uuids=['3c9807d53f771f88108ceb156b25764d']
+
+# Theme
+[Profiles/3c9807d53f771f88108ceb156b25764d]
+palette='Tomorrow Night Bright'
+
+# Ctrl+1 to Ctrl+9 and Ctrl+0: go to tab 1-10
+# Ctrl+Tab and Ctrl+Shift+Tab: next and previous tab
+[Shortcuts]
+focus-tab-1='<Control>1'
+focus-tab-2='<Control>2'
+focus-tab-3='<Control>3'
+focus-tab-4='<Control>4'
+focus-tab-5='<Control>5'
+focus-tab-6='<Control>6'
+focus-tab-7='<Control>7'
+focus-tab-8='<Control>8'
+focus-tab-9='<Control>9'
+focus-tab-10='<Control>0'
+move-next-tab='<Control>Tab'
+move-previous-tab='<Control><Shift>Tab'
