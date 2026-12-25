@@ -116,6 +116,7 @@
     // shfmt
     //===========================================================================
     "[shellscript]": {
+        "editor.insertSpaces": true, // spaces instead of the extension's default tabs
         "editor.formatOnSave": true, // format Bash scripts on save
         "editor.defaultFormatter": "mkhl.shfmt" // shfmt as the shell formatter
     },
