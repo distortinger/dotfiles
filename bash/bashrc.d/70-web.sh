@@ -17,11 +17,11 @@ fi
 #===========================================================================
 # Terminal Only: Aliases
 #===========================================================================
-# Moon
-alias moon='curl -fsS "https://wttr.in/Moon?F"'
-
 # IP Address
 alias myip='curl -fsS https://icanhazip.com'
+
+# Moon
+alias moon='curl -fsS "https://wttr.in/Moon?F"'
 
 #===========================================================================
 # Terminal Only: Functions
