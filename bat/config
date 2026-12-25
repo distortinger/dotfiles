@@ -1,0 +1,11 @@
+# ~/.config/bat/config
+
+# Theme
+--theme="Monokai Extended Bright"
+
+# Style
+--style="numbers,changes"
+
+# File Types
+--map-syntax "*tmux.conf:Bourne Again Shell (bash)"
+--map-syntax "*.dconf:INI"
