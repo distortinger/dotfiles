@@ -1,4 +1,4 @@
-# ~/.bashrc.d/web.sh - weather, moon and my IP address
+# ~/.bashrc.d/70-web.sh - weather, moon and my IP address
 # shellcheck shell=bash
 
 #===========================================================================

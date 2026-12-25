@@ -1,4 +1,4 @@
-# ~/.bashrc.d/environment.sh - default programs, history and other variables
+# ~/.bashrc.d/10-environment.sh - default programs, history and other variables
 # shellcheck shell=bash
 
 #===========================================================================

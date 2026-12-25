@@ -1,4 +1,4 @@
-# ~/.bashrc.d/vim.sh - find files and text, and open them in vim
+# ~/.bashrc.d/50-vim.sh - find files and text, and open them in vim
 # shellcheck shell=bash
 
 #===========================================================================

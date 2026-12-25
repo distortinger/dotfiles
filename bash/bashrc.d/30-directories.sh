@@ -1,4 +1,4 @@
-# ~/.bashrc.d/directories.sh - directory shortcuts and navigation
+# ~/.bashrc.d/30-directories.sh - directory shortcuts and navigation
 # shellcheck shell=bash disable=SC2034,SC2125
 
 #===========================================================================

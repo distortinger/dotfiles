@@ -1,4 +1,4 @@
-# ~/.bashrc.d/bat.sh - cat with colors, using bat
+# ~/.bashrc.d/50-bat.sh - cat with colors, using bat
 # shellcheck shell=bash
 
 #===========================================================================
