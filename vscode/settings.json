@@ -26,6 +26,10 @@
     // Themes
     //===========================================================================
     "workbench.colorTheme": "Monokai",
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#000000", // black in every window
+        "activityBarBadge.background": "#424242" // gray instead of bright blue
+    },
     //===========================================================================
     // Linked Editing
     //===========================================================================
@@ -37,13 +41,15 @@
     //===========================================================================
     // Peacock
     //===========================================================================
+    "peacock.affectActivityBar": false, // color only the title bar and status bar
     "peacock.favoriteColors": [
-        { "name": "H1 Purple", "value": "#8E5BA6" },
-        { "name": "H2 Red", "value": "#A94442" },
-        { "name": "H3 Green", "value": "#4F8A3A" },
-        { "name": "H4 Blue", "value": "#4778A8" },
-        { "name": "H5 Orange", "value": "#B07D45" },
-        { "name": "H6 Teal", "value": "#3E847E" }
+        { "name": "Black", "value": "#000000" },
+        { "name": "Red", "value": "#581B21" },
+        { "name": "Amber", "value": "#4D3600" },
+        { "name": "Green", "value": "#123B07" },
+        { "name": "Teal", "value": "#004349" },
+        { "name": "Blue", "value": "#142D60" },
+        { "name": "Purple", "value": "#462052" }
     ],
     //===========================================================================
     // Error Lens
