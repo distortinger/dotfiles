@@ -18,6 +18,7 @@
     },
     "peacock.color": "#000000",
     "files.associations": {
-        "*tmux.conf": "tmux"
+        "*tmux.conf": "tmux",
+        ".inputrc": "inputrc"
     }
 }
