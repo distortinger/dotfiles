@@ -26,9 +26,6 @@ if command -v vim >/dev/null; then
     export VISUAL=vim
 fi
 
-# Command Line
-set -o vi # vim keys
-
 # Pager
 export PAGER=less
 export LESS='-R -F -i' # keep colors, quit if it fits on one screen, ignore case in searches

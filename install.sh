@@ -33,6 +33,10 @@ function settings() {
     BAT_FILE=$REPO_DIR/bat/config
     BAT_DIR=~/.config/bat
 
+    # Readline
+    READLINE_FILE=$REPO_DIR/readline/.inputrc
+    READLINE_DIR=~
+
     # Tmux
     TMUX_FILE=$REPO_DIR/tmux/.tmux.conf
     TMUX_DIR=~
@@ -256,8 +260,9 @@ function main() {
         link_file "$file" "$BASH_DIR"
     done
 
-    # Bat, Tmux and Vim
+    # Bat, Readline, Tmux and Vim
     link_file "$BAT_FILE" "$BAT_DIR"
+    link_file "$READLINE_FILE" "$READLINE_DIR"
     link_file "$TMUX_FILE" "$TMUX_DIR"
     link_file "$VIM_FILE" "$VIM_DIR"
 
