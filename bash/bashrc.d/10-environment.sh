@@ -6,7 +6,7 @@
 #===========================================================================
 # Go Programs
 if [[ -d ~/go/bin && :$PATH: != *":$HOME/go/bin:"* ]]; then
-	export PATH="$PATH:$HOME/go/bin"
+    export PATH="$PATH:$HOME/go/bin"
 fi
 
 #===========================================================================
@@ -14,7 +14,7 @@ fi
 #===========================================================================
 # Skip the rest in scripts
 if [[ $- != *i* ]]; then
-	return 0
+    return 0
 fi
 
 #===========================================================================
@@ -22,9 +22,12 @@ fi
 #===========================================================================
 # Editor
 if command -v vim >/dev/null; then
-	export EDITOR=vim
-	export VISUAL=vim
+    export EDITOR=vim
+    export VISUAL=vim
 fi
+
+# Command Line
+set -o vi # vim keys
 
 # Pager
 export PAGER=less
@@ -48,7 +51,7 @@ export HISTTIMEFORMAT='%F %T  '
 
 # Save every command right away
 if [[ ${PROMPT_COMMAND[*]} != *'history -a'* ]]; then
-	PROMPT_COMMAND+=('history -a')
+    PROMPT_COMMAND+=('history -a')
 fi
 
 #===========================================================================
