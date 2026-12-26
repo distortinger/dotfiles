@@ -51,9 +51,8 @@
 /* --- Inline Code --- */
 .markdown-source-view.mod-cm6 .cm-inline-code:not(.cm-formatting),
 .markdown-source-view.mod-cm6 .cm-line code,
-.markdown-preview-view code {
-  color: rgb(199, 37, 78);
-  background-color: rgb(30, 31, 28);
+.markdown-preview-view :not(pre) > code {
+  color: rgb(240, 60, 90);
 }
 
 /*===========================================================================

@@ -16,6 +16,11 @@
   --code-background: #3e3d32; /* code block background */
 }
 
+/* --- Inline Code --- */
+.theme-dark {
+  --code-inline-background: #1e1f1c; /* inline code background */
+}
+
 /* --- Syntax --- */
 .theme-dark {
   --code-normal: #f8f8f2; /* plain code */
